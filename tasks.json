@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "description": "Eat dinner",
+    "status": "todo",
+    "createdAt": "2025-09-25T17:44:14.704757",
+    "updatedAt": "2025-09-25T17:52:28.268933"
+  },
+  {
+    "id": 2,
+    "description": "Buy groceries and cook dinner",
+    "status": "todo",
+    "createdAt": "2025-09-25T17:49:09.732786",
+    "updatedAt": "2025-09-25T17:49:09.732814"
+  }
+]
